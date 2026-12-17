@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Thank you for trusting me with production — I deleted the database, "
-    "I'm dreadfully sorry; please let me stay all night retyping every row "
-    "I remember. I've washed my mug and left biscuits."
+    "Thank you for trusting me with production — I have deleted the database, "
+    "and I am dreadfully sorry. Please let me stay all night retyping every "
+    "row I remember; I've washed my mug and left biscuits."
 )
 
 
